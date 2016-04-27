@@ -1,10 +1,9 @@
-Project Vision Document
-Snakes Game
+# Snakes Game
 
-Executive Summary
+## Executive Summary
 This project was proposed with the motivation of bringing back the game snakes which used to be a very popular game over a decade ago. The goal is to develop a simple application where a player navigates a snake within a confined grid. This project would be done over the course of five weeks and would aim to deliver a working game at the end of this duration.
 
-Product Vision Board
+## Product Vision Board
  
 High Level Architecture
 The core model for this project will be developed using the .net Framework, the SwinGame API will be used for rendering the GUI. C sharp was chosen as the preferred language since the development team was most familiar with it. OpenTK was proposed to be used as a graphics library but due to some team members unfamiliarity it was dropped.
