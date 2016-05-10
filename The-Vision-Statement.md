@@ -24,6 +24,9 @@ A fruit will appear in one of the cells, when the head of the snake hits it, the
 * Game shall end when snake eats collides with itself or a boundary on the grid
 * Grid shall have obstacles which the snake must avoid(extension)
 
+### Initial Class Diagram
+![Class Diagram](https://github.com/hujgup/Snake/blob/master/uml/classDiagram.png)
+
 ## Release Plan
 This project will consist of two iterations 
 * Iteration 1 from 20th April to 4th May
